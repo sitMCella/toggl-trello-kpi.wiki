@@ -16,7 +16,7 @@ The file `configuration/settings.yml` contains the application configurations.
 
 ### Configure the Toggl API Token
 
-The Toggl API Token can be retrieved from the user profile in Toggl.
+The Toggl API Token can be retrieved from the user profile settings in Toggl.
 
 Add the Toggl API Token to the property "TOGGL_API_TOKEN" in `configuration/settings.yml`.
 

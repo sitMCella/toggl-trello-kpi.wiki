@@ -46,10 +46,13 @@ https://trello.com/1/authorize?key=<Trello_App_Key>&name=my_api_key&expiration=3
 
 Add the Trello API Token to the property "TRELLO_API_TOKEN" in `configuration/settings.yml`.
 
-Run the following curl command to test the REST API call:
+Run the following curl command to retrieve the list of boards:
+
 ```sh
 curl -H "accept: application/json" -X GET "https://api.trello.com/1/members/me/boards?key={Trello_App_Key}&token={Trello_Token}" | jq '.'
 ```
+
+Add the Trello Board ID to the property "TRELLO_BOARD_ID" in `configuration/settings.yml`.
 
 ### Configure the Trello Labels
 

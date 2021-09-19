@@ -2,6 +2,18 @@
 
 The following documentation should be used as main reference for configuring and running the application.
 
+The following project creates a dashboard for Key Performance Indicators (KPIs) visualization. The data is retrieved from Trello and Toggl.
+
+The dashboard is used for monitoring the tasks assigned to a specific team member on one or multiple projects.
+
+Grafana is used as visualization tool, and a custom dashboard has been created for visualize the Toggl and Trello data.
+
+Golang is used for retrieving the Toggl data using the Toggl Reports API and the Trello cards using the Trello API.
+
+## Application Configuration
+
+The [Application-Configuration](https://github.com/sitMCella/toggl-trello-kpi/wiki/Application-Configuration) page describes the general configuration of the application.
+
 ## Toggl Configuration
 
 The [Toggl-Configuration](https://github.com/sitMCella/toggl-trello-kpi/wiki/Toggl-Configuration) page describes the configuration of the Toggl Workspace.
