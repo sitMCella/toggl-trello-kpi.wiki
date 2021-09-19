@@ -8,7 +8,9 @@ After logging in Trello, the first step of the configuration is the creation of 
 
 ## Create and Configure the Cards
 
-After the creation of the Trello Board, you can start creating the Cards.
+After the creation of the Trello Board, you can start creating the Cards. The following is an example of a Trello Board with some Cards:
+
+![Trello Board](https://github.com/sitMCella/toggl-trello-kpi/wiki/images/Trello_Board.png)
 
 Each card must have the following label types:
 * Project
