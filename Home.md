@@ -26,3 +26,6 @@ The [Trello-Configuration](https://github.com/sitMCella/toggl-trello-kpi/wiki/Tr
 
 The [Grafana-Configuration](https://github.com/sitMCella/toggl-trello-kpi/wiki/Grafana-Configuration) page describes the configuration of the Grafana Dashboard.
 
+## Usage Example
+
+The [Usage-Example](https://github.com/sitMCella/toggl-trello-kpi/wiki/Usage-Example) page describes a complete usage example of the application.
