@@ -65,7 +65,9 @@ The following is an example of the file "data/toggl_time_entries_february.csv":
 ```csv
 Id,Description,Start,Stop,Duration,Billable,Workspace_id,Project_id,Tags,Trello_card_id
 5476794780,Work on an initial design of the application.,2021-02-16T09:00:00Z,2021-02-16T12:00:00Z,10800,false,946245,945251863,DevOps engineer,
-4524674311,Implement the application based on the initial design.,2021-02-16T13:00:00Z,2021-02-16T17:00:00Z,14400,false,946245,945251863,DevOps engineer,
+5321676357,Investigate the tools and framweork to use for the initial implementation.,2021-02-16T13:00:00Z,2021-02-16T17:00:00Z,14400,false,946245,945251863,DevOps engineer,
+5942555324,Investigate the tools and framweork to use for the initial implementation.,2021-02-17T09:00:00Z,2021-02-17T12:00:00Z,10800,false,946245,945251863,DevOps engineer,
+4524674311,Implement the application based on the initial design.,2021-02-17T13:00:00Z,2021-02-17T17:00:00Z,14400,false,946245,945251863,DevOps engineer,
 ```
 
 ## Assign the Trello Card IDs to the Toggl entries
@@ -77,7 +79,9 @@ The file "data/toggl_time_entries_february.csv" should be updated as following, 
 ```csv
 Id,Description,Start,Stop,Duration,Billable,Workspace_id,Project_id,Tags,Trello_card_id
 5476794780,Work on an initial design of the application.,2021-02-16T09:00:00Z,2021-02-16T12:00:00Z,10800,false,946245,945251863,DevOps engineer,61474d4b26e8682cf6884bf4
-4524674311,Implement the application based on the initial design.,2021-02-16T13:00:00Z,2021-02-16T17:00:00Z,14400,false,946245,945251863,DevOps engineer,61474e97857267779c89fd4a
+5321676357,Investigate the tools and framweork to use for the initial implementation.,2021-02-16T13:00:00Z,2021-02-16T17:00:00Z,14400,false,946245,945251863,DevOps engineer,6147505e1f9bd20d809547a8
+5942555324,Investigate the tools and framweork to use for the initial implementation.,2021-02-17T09:00:00Z,2021-02-17T12:00:00Z,10800,false,946245,945251863,DevOps engineer,6147505e1f9bd20d809547a8
+4524674311,Implement the application based on the initial design.,2021-02-17T13:00:00Z,2021-02-17T17:00:00Z,14400,false,946245,945251863,DevOps engineer,61474e97857267779c89fd4a
 ```
 
 Currently the application does not offer any tools that might help on the assignment of the Trello Card ID for the Toggl entries.
@@ -129,3 +133,7 @@ password: admin
 ```
 
 Open the Dashboard "Toggl and Trello" in Grafana.
+
+The following is the Grafana dashboard:
+
+![Grafana Dashboard](https://github.com/sitMCella/toggl-trello-kpi/wiki/images/Grafana_Dashboard_example.png)
