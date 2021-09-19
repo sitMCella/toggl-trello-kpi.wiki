@@ -1,6 +1,6 @@
 # Usage Example
 
-The following page describes a complete exmaple and will guide you through the application work flow.
+The following page shows a complete example and will guide you through the application work flow.
 
 ## Build the application
 
@@ -52,7 +52,7 @@ Run the following command to download the Toggl entries information as a CSV fil
 ./toggl-trello-kpi -choice=1 2021 02
 ```
 
-Nothe that the application command requires you to specify the year and the month (as number) as command line parameters.
+Note that the application command requires you to specify the year and the number of the month as command line parameters.
 
 Move the CSV file in the directory "data":
 
