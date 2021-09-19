@@ -1,6 +1,6 @@
 # Key Perfomance Indicators (KPIs) for Toggl and Trello
 
-The following documentation should be used as main reference for configuring and running the application.
+The following documentation should be used as main reference for configuring the application.
 
 The following project creates a dashboard for Key Performance Indicators (KPIs) visualization. The data is retrieved from Trello and Toggl.
 
@@ -21,3 +21,8 @@ The [Toggl-Configuration](https://github.com/sitMCella/toggl-trello-kpi/wiki/Tog
 ## Trello Configuration
 
 The [Trello-Configuration](https://github.com/sitMCella/toggl-trello-kpi/wiki/Trello-Configuration) page describes the configuration of the Trello Board.
+
+## Grafana Configuration
+
+The [Grafana-Configuration](https://github.com/sitMCella/toggl-trello-kpi/wiki/Grafana-Configuration) page describes the configuration of the Grafana Dashboard.
+
