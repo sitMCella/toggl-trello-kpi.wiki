@@ -32,6 +32,27 @@ The following is another example of Card and labels. Notice that the colour of t
 
 The file `configuration/settings.yml` contains the application configurations.
 
+### Configure the Trello Keys
+
+Generate the Trello App Key from the web page:
+ `https://trello.com/app-key`
+
+Add the Trello App Key to the property "TRELLO_APP_KEY" in `configuration/settings.yml`.
+
+Generate the API Token for the application from the web page:
+```http
+https://trello.com/1/authorize?key=<Trello_App_Key>&name=my_api_key&expiration=30days&response_type=token
+```
+
+Add the Trello API Token to the property "TRELLO_API_TOKEN" in `configuration/settings.yml`.
+
+Run the following curl command to test the REST API call:
+```sh
+curl -H "accept: application/json" -X GET "https://api.trello.com/1/members/me/boards?key={Trello_App_Key}&token={Trello_Token}" | jq '.'
+```
+
+### Configure the Trello Labels
+
 Add the Trello Card label colors to the corresponding properties in `configuration/settings.yml`. For example:
 
 ```yaml
