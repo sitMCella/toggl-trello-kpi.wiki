@@ -175,6 +175,6 @@ password: admin
 
 Open the Dashboard "Toggl and Trello" in Grafana.
 
-The following is the Grafana dashboard:
+The following is the Grafana dashboard. The screenshot shows the Toggl data from two consecutive months. 
 
 ![Grafana Dashboard](https://github.com/sitMCella/toggl-trello-kpi/wiki/images/Grafana_Dashboard_example.png)
