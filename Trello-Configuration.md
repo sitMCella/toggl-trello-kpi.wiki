@@ -39,7 +39,7 @@ Add the Trello App Key to the property "TRELLO_APP_KEY" in `configuration/settin
 
 Generate the API Token for the application from the web page.
 
-```http
+```sh
 https://trello.com/1/authorize?key=<Trello_App_Key>&name=my_api_key&expiration=30days&response_type=token
 ```
 
