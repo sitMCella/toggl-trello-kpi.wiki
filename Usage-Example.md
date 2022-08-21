@@ -1,10 +1,8 @@
-# Usage Example
-
-The following page shows a complete example and will guide you through the application work flow.
+The following page shows a complete example use case and will guide you through the application work flow.
 
 ## Build the application
 
-Build the application using Golang. Use the proper GOOS and GOARCH parameters from https://golang.org/doc/install/source#environment:
+Build the application using Golang. Use the proper GOOS and GOARCH parameters from https://golang.org/doc/install/source#environment.
 
 ```sh
 env GOOS=[host_operating_system] GOARCH=[host_cpu] go build -o toggl-trello-kpi cmd/main.go
@@ -76,25 +74,25 @@ mv toggl_time_entries.csv data/toggl_time_entries_february.csv
 The following is an example of the file "data/toggl_time_entries_february.csv":
 
 ```csv
-Id,Description,Start,Stop,Duration,Billable,Workspace_id,Project_id,Tags,Trello_card_id
-5476794780,Work on an initial design of the application.,2021-02-16T09:00:00Z,2021-02-16T12:00:00Z,10800,false,946245,945251863,DevOps engineer,
-5321676357,Investigate the tools and framweork to use for the initial implementation.,2021-02-16T13:00:00Z,2021-02-16T18:00:00Z,18000,false,946245,945251863,DevOps engineer,
-5942555324,Investigate the tools and framweork to use for the initial implementation.,2021-02-17T09:00:00Z,2021-02-17T12:00:00Z,10800,false,946245,945251863,DevOps engineer,
-4524674311,Implement the application based on the initial design.,2021-02-17T13:00:00Z,2021-02-17T17:00:00Z,14400,false,946245,945251863,DevOps engineer,
-4253985632,Implement the application based on the initial design.,2021-02-18T09:00:00Z,2021-02-18T12:00:00Z,10800,false,946245,945251863,DevOps engineer,
-5029885919,Work on the initial configuration of the Kubernetes environment.,2021-02-18T13:00:00Z,2021-02-18T18:00:00Z,18000,false,946245,945251863,DevOps engineer,
-5472768404,Meeting on the design of the first feature.,2021-02-19T09:00:00Z,2021-02-19T11:00:00Z,7200,false,946245,945251863,DevOps engineer,
-5396795871,Work on the initial configuration of the Kubernetes environment.,2021-02-19T11:00:00Z,2021-02-19T12:00:00Z,3600,false,946245,945251863,DevOps engineer,
-3425256994,Investigate the libraries to use for the first feature.,2021-02-22T09:00:00Z,2021-02-22T11:00:00Z,7200,false,946245,945251863,DevOps engineer,
-4712135746,Compare the libraries to use for the first feature.,2021-02-22T11:00:00Z,2021-02-22T12:00:00Z,3600,false,946245,945251863,DevOps engineer,
-1027830889,Compare the libraries to use for the first feature.,2021-02-22T13:00:00Z,2021-02-22T16:00:00Z,10800,false,946245,945251863,DevOps engineer,
-9311361845,Work on the initial configuration of the Kubernetes environment.,2021-02-22T16:00:00Z,2021-02-22T18:00:00Z,7200,false,946245,945251863,DevOps engineer,
-6919651667,Meeting on the libraries to use for the first feature.,2021-02-23T09:00:00Z,2021-02-23T11:00:00Z,7200,false,946245,945251863,DevOps engineer,
-3771914091,Work on the application accessibility issue.,2021-02-23T11:00:00Z,2021-02-23T13:00:00Z,7200,false,946245,945251863,DevOps engineer,
-6672367132,Implement the first feature.,2021-02-23T14:00:00Z,2021-02-23T18:00:00Z,14400,false,946245,945251863,DevOps engineer,
-6112679676,Upgrade the Kubernetes environment.,2021-02-24T09:00:00Z,2021-02-24T13:00:00Z,10800,false,946245,945251863,DevOps engineer,
-6894504973,Upgrade the Kubernetes environment.,2021-02-24T13:00:00Z,2021-02-24T15:00:00Z,7200,false,946245,945251863,DevOps engineer,
-1579597143,Implement the first feature.,2021-02-24T15:00:00Z,2021-02-23T18:00:00Z,10800,false,946245,945251863,DevOps engineer,
+Id,Description,Start,Stop,Duration,Billable,Workspace_id,Project_id,Project_name,Tags,Trello_card_id
+5476794780,Work on an initial design of the application.,2021-02-16T09:00:00Z,2021-02-16T12:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",
+5321676357,Investigate the tools and framweork to use for the initial implementation.,2021-02-16T13:00:00Z,2021-02-16T18:00:00Z,18000,false,946245,945251863,Acme App,"DevOps engineer",
+5942555324,Investigate the tools and framweork to use for the initial implementation.,2021-02-17T09:00:00Z,2021-02-17T12:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",
+4524674311,Implement the application based on the initial design.,2021-02-17T13:00:00Z,2021-02-17T17:00:00Z,14400,false,946245,945251863,Acme App,"DevOps engineer",
+4253985632,Implement the application based on the initial design.,2021-02-18T09:00:00Z,2021-02-18T12:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",
+5029885919,Work on the initial configuration of the Kubernetes environment.,2021-02-18T13:00:00Z,2021-02-18T18:00:00Z,18000,false,946245,945251863,Acme App,"DevOps engineer",
+5472768404,Meeting on the design of the first feature.,2021-02-19T09:00:00Z,2021-02-19T11:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",
+5396795871,Work on the initial configuration of the Kubernetes environment.,2021-02-19T11:00:00Z,2021-02-19T12:00:00Z,3600,false,946245,945251863,Acme App,"DevOps engineer",
+3425256994,Investigate the libraries to use for the first feature.,2021-02-22T09:00:00Z,2021-02-22T11:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",
+4712135746,Compare the libraries to use for the first feature.,2021-02-22T11:00:00Z,2021-02-22T12:00:00Z,3600,false,946245,945251863,Acme App,"DevOps engineer",
+1027830889,Compare the libraries to use for the first feature.,2021-02-22T13:00:00Z,2021-02-22T16:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",
+9311361845,Work on the initial configuration of the Kubernetes environment.,2021-02-22T16:00:00Z,2021-02-22T18:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",
+6919651667,Meeting on the libraries to use for the first feature.,2021-02-23T09:00:00Z,2021-02-23T11:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",
+3771914091,Work on the application accessibility issue.,2021-02-23T11:00:00Z,2021-02-23T13:00:00Z,7200,false,946245,945251863,Umbrella App,"DevOps engineer",
+6672367132,Implement the first feature.,2021-02-23T14:00:00Z,2021-02-23T18:00:00Z,14400,false,946245,945251863,Acme App,"DevOps engineer",
+6112679676,Upgrade the Kubernetes environment.,2021-02-24T09:00:00Z,2021-02-24T13:00:00Z,10800,false,946245,945251863,Umbrella App,"DevOps engineer",
+6894504973,Upgrade the Kubernetes environment.,2021-02-24T13:00:00Z,2021-02-24T15:00:00Z,7200,false,946245,945251863,Umbrella App,"DevOps engineer",
+1579597143,Implement the first feature.,2021-02-24T15:00:00Z,2021-02-23T18:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",
 ```
 
 ## Assign the Trello Card IDs to the Toggl entries
@@ -104,25 +102,25 @@ Open the file "data/toggl_time_entries_february.csv" and manually add the value 
 The file "data/toggl_time_entries_february.csv" should be updated as following, based on the current example:
 
 ```csv
-Id,Description,Start,Stop,Duration,Billable,Workspace_id,Project_id,Tags,Trello_card_id
-5476794780,Work on an initial design of the application.,2021-02-16T09:00:00Z,2021-02-16T12:00:00Z,10800,false,946245,945251863,DevOps engineer,61474d4b26e8682cf6884bf4
-5321676357,Investigate the tools and framweork to use for the initial implementation.,2021-02-16T13:00:00Z,2021-02-16T18:00:00Z,18000,false,946245,945251863,DevOps engineer,6147505e1f9bd20d809547a8
-5942555324,Investigate the tools and framweork to use for the initial implementation.,2021-02-17T09:00:00Z,2021-02-17T12:00:00Z,10800,false,946245,945251863,DevOps engineer,6147505e1f9bd20d809547a8
-4524674311,Implement the application based on the initial design.,2021-02-17T13:00:00Z,2021-02-17T17:00:00Z,14400,false,946245,945251863,DevOps engineer,61474e97857267779c89fd4a
-4253985632,Implement the application based on the initial design.,2021-02-18T09:00:00Z,2021-02-18T12:00:00Z,10800,false,946245,945251863,DevOps engineer,61474e97857267779c89fd4a
-5029885919,Work on the initial configuration of the Kubernetes environment.,2021-02-18T13:00:00Z,2021-02-18T18:00:00Z,18000,false,946245,945251863,DevOps engineer,61476l5jbouu44td35j9ph7i
-5472768404,Meeting on the design of the first feature.,2021-02-19T09:00:00Z,2021-02-19T11:00:00Z,7200,false,946245,945251863,DevOps engineer,6147yy3339pef66dynwxd9bt
-5396795871,Work on the initial configuration of the Kubernetes environment.,2021-02-19T11:00:00Z,2021-02-19T12:00:00Z,3600,false,946245,945251863,DevOps engineer,61476l5jbouu44td35j9ph7i
-3425256994,Investigate the libraries to use for the first feature.,2021-02-22T09:00:00Z,2021-02-22T11:00:00Z,7200,false,946245,945251863,DevOps engineer,6147r399pdd5559hwsk6dssq
-4712135746,Compare the libraries to use for the first feature.,2021-02-22T11:00:00Z,2021-02-22T12:00:00Z,3600,false,946245,945251863,DevOps engineer,6147r399pdd5559hwsk6dssq
-1027830889,Compare the libraries to use for the first feature.,2021-02-22T13:00:00Z,2021-02-22T16:00:00Z,10800,false,946245,945251863,DevOps engineer,6147r399pdd5559hwsk6dssq
-9311361845,Work on the initial configuration of the Kubernetes environment.,2021-02-22T16:00:00Z,2021-02-22T18:00:00Z,7200,false,946245,945251863,DevOps engineer,61476l5jbouu44td35j9ph7i
-6919651667,Meeting on the libraries to use for the first feature.,2021-02-23T09:00:00Z,2021-02-23T11:00:00Z,7200,false,946245,945251863,DevOps engineer,6147r399pdd5559hwsk6dssq
-3771914091,Work on the application accessibility issue.,2021-02-23T11:00:00Z,2021-02-23T13:00:00Z,7200,false,946245,945251863,DevOps engineer,6147wecm3cui12ui0l37n6p9
-6672367132,Implement the first feature.,2021-02-23T14:00:00Z,2021-02-23T18:00:00Z,14400,false,946245,945251863,DevOps engineer,6147uhr09w7123hwx0fu8sjy
-6112679676,Upgrade the Kubernetes environment.,2021-02-24T09:00:00Z,2021-02-24T13:00:00Z,10800,false,946245,945251863,DevOps engineer,6147c3431eanv10bgyh6kuw1
-6894504973,Upgrade the Kubernetes environment.,2021-02-24T13:00:00Z,2021-02-24T15:00:00Z,7200,false,946245,945251863,DevOps engineer,6147c3431eanv10bgyh6kuw1
-1579597143,Implement the first feature.,2021-02-24T15:00:00Z,2021-02-23T18:00:00Z,10800,false,946245,945251863,DevOps engineer,6147uhr09w7123hwx0fu8sjy
+Id,Description,Start,Stop,Duration,Billable,Workspace_id,Project_id,Project_name,Tags,Trello_card_id
+5476794780,Work on an initial design of the application.,2021-02-16T09:00:00Z,2021-02-16T12:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",61474d4b26e8682cf6884bf4
+5321676357,Investigate the tools and framweork to use for the initial implementation.,2021-02-16T13:00:00Z,2021-02-16T18:00:00Z,18000,false,946245,945251863,Acme App,"DevOps engineer",6147505e1f9bd20d809547a8
+5942555324,Investigate the tools and framweork to use for the initial implementation.,2021-02-17T09:00:00Z,2021-02-17T12:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",6147505e1f9bd20d809547a8
+4524674311,Implement the application based on the initial design.,2021-02-17T13:00:00Z,2021-02-17T17:00:00Z,14400,false,946245,945251863,Acme App,"DevOps engineer",61474e97857267779c89fd4a
+4253985632,Implement the application based on the initial design.,2021-02-18T09:00:00Z,2021-02-18T12:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",61474e97857267779c89fd4a
+5029885919,Work on the initial configuration of the Kubernetes environment.,2021-02-18T13:00:00Z,2021-02-18T18:00:00Z,18000,false,946245,945251863,Acme App,"DevOps engineer",61476l5jbouu44td35j9ph7i
+5472768404,Meeting on the design of the first feature.,2021-02-19T09:00:00Z,2021-02-19T11:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",6147yy3339pef66dynwxd9bt
+5396795871,Work on the initial configuration of the Kubernetes environment.,2021-02-19T11:00:00Z,2021-02-19T12:00:00Z,3600,false,946245,945251863,Acme App,"DevOps engineer",61476l5jbouu44td35j9ph7i
+3425256994,Investigate the libraries to use for the first feature.,2021-02-22T09:00:00Z,2021-02-22T11:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",6147r399pdd5559hwsk6dssq
+4712135746,Compare the libraries to use for the first feature.,2021-02-22T11:00:00Z,2021-02-22T12:00:00Z,3600,false,946245,945251863,Acme App,"DevOps engineer",6147r399pdd5559hwsk6dssq
+1027830889,Compare the libraries to use for the first feature.,2021-02-22T13:00:00Z,2021-02-22T16:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",6147r399pdd5559hwsk6dssq
+9311361845,Work on the initial configuration of the Kubernetes environment.,2021-02-22T16:00:00Z,2021-02-22T18:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",61476l5jbouu44td35j9ph7i
+6919651667,Meeting on the libraries to use for the first feature.,2021-02-23T09:00:00Z,2021-02-23T11:00:00Z,7200,false,946245,945251863,Acme App,"DevOps engineer",6147r399pdd5559hwsk6dssq
+3771914091,Work on the application accessibility issue.,2021-02-23T11:00:00Z,2021-02-23T13:00:00Z,7200,false,946245,945251863,Umbrella App,"DevOps engineer",6147wecm3cui12ui0l37n6p9
+6672367132,Implement the first feature.,2021-02-23T14:00:00Z,2021-02-23T18:00:00Z,14400,false,946245,945251863,Acme App,"DevOps engineer",6147uhr09w7123hwx0fu8sjy
+6112679676,Upgrade the Kubernetes environment.,2021-02-24T09:00:00Z,2021-02-24T13:00:00Z,10800,false,946245,945251863,Umbrella App,"DevOps engineer",6147c3431eanv10bgyh6kuw1
+6894504973,Upgrade the Kubernetes environment.,2021-02-24T13:00:00Z,2021-02-24T15:00:00Z,7200,false,946245,945251863,Umbrella App,"DevOps engineer",6147c3431eanv10bgyh6kuw1
+1579597143,Implement the first feature.,2021-02-24T15:00:00Z,2021-02-23T18:00:00Z,10800,false,946245,945251863,Acme App,"DevOps engineer",6147uhr09w7123hwx0fu8sjy
 ```
 
 Currently the application does not offer any tools that might help on the assignment of the Trello Card ID for the Toggl entries.

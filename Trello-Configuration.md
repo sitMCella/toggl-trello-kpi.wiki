@@ -1,5 +1,3 @@
-# Trello Configuration
-
 The application has an integration with Trello for retrieving the cards and the labels for each card.
 
 ## Create a Trello Board
@@ -39,20 +37,21 @@ Generate the Trello App Key from the web page:
 
 Add the Trello App Key to the property "TRELLO_APP_KEY" in `configuration/settings.yml`.
 
-Generate the API Token for the application from the web page:
+Generate the API Token for the application from the web page.
+
 ```http
 https://trello.com/1/authorize?key=<Trello_App_Key>&name=my_api_key&expiration=30days&response_type=token
 ```
 
 Add the Trello API Token to the property "TRELLO_API_TOKEN" in `configuration/settings.yml`.
 
-Run the following curl command to test the REST API call:
+Run the following curl command to test the REST API call.
 
 ```sh
 curl -H "accept: application/json" -X GET "https://api.trello.com/1/members/me/boards?key={Trello_App_Key}&token={Trello_Token}" | jq '.'
 ```
 
-Run the following curl command in order to retrieve the list of boards from Trello:
+Run the following curl command in order to retrieve the list of boards from Trello.
 
 ```sh
 curl -H "accept: application/json" -X GET "https://api.trello.com/1/members/me/boards?fields=name,url&key={Trello_App_Key}&token={Trello_Token}" | jq '.'

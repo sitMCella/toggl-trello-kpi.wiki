@@ -1,8 +1,8 @@
-# Grafana Configuration
+The application makes use of a Grafana dashboard for visualizing the Key Perfomance Indicators (KPIs).
 
-The application uses a Grafana Dashboard for visualizing the Key Perfomance Indicators (KPIs).
+## Grafana Dashboard Configuration
 
-The application requires you to configure the start and end month for the charts in the Grafana Dashboard, for example:
+The application requires you to configure the year, the start month, and end month for the time data to visualize in the Grafana Dashboard charts, for example:
 
 ```yaml
 GRAFANA_YEAR: "2021"
