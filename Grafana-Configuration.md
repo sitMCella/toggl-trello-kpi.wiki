@@ -9,3 +9,14 @@ GRAFANA_YEAR: "2021"
 GRAFANA_START_MONTH: "02"
 GRAFANA_END_MONTH: "08"
 ```
+
+## Configure the Grafana plugins
+
+This project makes use of the Grafana plugin: https://github.com/grafana/piechart-panel.git.
+
+Run the following commands to install the plugin:
+
+```sh
+cd ./grafana/plugins
+git clone https://github.com/grafana/piechart-panel.git --branch release-1.3.8
+```

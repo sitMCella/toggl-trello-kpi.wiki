@@ -20,6 +20,8 @@ Run the application with the following command line parameter in order to create
 
 ## Download the Trello cards information as CSV file
 
+Define the Trello parameters in the configuration file. Read the [Trello-Configuration].
+
 Run the following command to download the Trello cards information as a CSV file. The name of the CSV file is "trello_entries.csv":
 
 ```sh
@@ -30,7 +32,7 @@ Move the CSV file in the directory "data":
 
 ```sh
 mkdir data
-mv trello_entries.csv data/
+mv trello_entries.csv data/trello_entries_acme_app.csv
 ```
 
 The following is an example of the file "trello_entries.csv":
@@ -56,6 +58,8 @@ Id,Name,Closed,Labels,Project,Customer,Team,Type
 ```
 
 ## Download the Toggl entries information as CSV file
+
+Define the Toggl parameters in the configuration file. Read the [Toggl-Configuration].
 
 Run the following command to download the Toggl entries information as a CSV file. The name of the CSV file is "toggl_time_entries.csv":
 
@@ -131,7 +135,7 @@ Create a Bash script with file name "data/insert_data.sh" with the following con
 
 ```sh
 cd ..
-./toggl-trello-kpi -choice=3 data/trello_entries.csv trello_card
+./toggl-trello-kpi -choice=3 data/trello_entries_acme_app.csv trello_card
 ./toggl-trello-kpi -choice=3 data/toggl_time_entries_february.csv toggl_time
 ```
 
